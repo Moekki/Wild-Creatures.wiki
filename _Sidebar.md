@@ -10,6 +10,9 @@
 - [All Creatures](Creatures)
 - [Spawning](Spawning)
 - [Items and Drops](Items-and-Drops)
+- [Crafting](Crafting)
+- [Equipment](Equipment)
+- [Decorations](Decorations)
 
 **Reference**
 - [Configuration](Configuration)

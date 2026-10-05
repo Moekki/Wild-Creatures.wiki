@@ -12,6 +12,7 @@ The mod runs on **Fabric, NeoForge and Forge** for Minecraft **26.3, 26.2, 26.1.
 - **Want baby animals?** [Breeding and Babies](Breeding-and-Babies) lists the food every creature needs.
 - **Looking for a pet?** [Taming](Taming) explains raccoons and otters.
 - **Can't find a creature?** [Spawning](Spawning) lists every biome and how to check spawns.
+- **What can I make from the drops?** [Crafting](Crafting), [Equipment](Equipment) and [Decorations](Decorations) show every recipe.
 - **Installing the mod or running a server?** See [Installation](Installation), [Configuration](Configuration) and [Commands](Commands).
 
 ## All pages
@@ -21,4 +22,6 @@ The mod runs on **Fabric, NeoForge and Forge** for Minecraft **26.3, 26.2, 26.1.
 | [Installation](Installation) | [Creatures](Creatures) | [Configuration](Configuration) |
 | [Breeding and Babies](Breeding-and-Babies) | [Spawning](Spawning) | [Commands](Commands) |
 | [Taming](Taming) | [Items and Drops](Items-and-Drops) | [Integrations](Integrations) |
-| [FAQ](FAQ) | | [Version History](Version-History) |
+| [FAQ](FAQ) | [Crafting](Crafting) | [Version History](Version-History) |
+| | [Equipment](Equipment) | |
+| | [Decorations](Decorations) | |

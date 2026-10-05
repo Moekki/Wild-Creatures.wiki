@@ -19,6 +19,17 @@ The biggest update so far. Available for Fabric, NeoForge and Forge on 26.3, 26.
 - Meerkat, Eagle, Firefly, Flamingo and Beaver.
 - New item: Flamingo Feather, crafts into pink dye.
 
+**Crafting**
+- Every creature drop now has a use: leather, feathers, slime balls and bone meal from drops, brewing with snake venom, scorpion stingers and shark fins, cooked duck eggs. See [Crafting](Crafting).
+- New arrows: Shark Tooth Arrow, Venom Arrow and Owl Feather Arrow.
+- New equipment: Down-Padded Boots, Crocodile Scale Armor, Big Crab Claw, Hunting Horn and Flamingo Feather Fan. See [Equipment](Equipment).
+
+**Decorations**
+- Fur rugs with a 3D head for bear, gorilla and wild boar, covering several blocks.
+- Crab shell blocks and mussel shell tiles with stairs and slabs.
+- Jellyfish lamp, jar and a firefly in a jar that flies around inside.
+- Heads for ten creatures (charged creeper, hunting or crafting) and a deer antler trophy. See [Decorations](Decorations).
+
 **New look**
 - All item icons and spawn eggs redrawn as 16×16 pixel art in the vanilla style.
 - Every animation rewritten.
@@ -30,6 +41,8 @@ The biggest update so far. Available for Fabric, NeoForge and Forge on 26.3, 26.
 - No natural spawns on NeoForge 26.3 (workaround for a NeoForge bug).
 - Flying creatures jittered in multiplayer.
 - Flickering model parts and wrong joints on several creatures.
+- Crabs in oceans still could not spawn.
+- Animation warnings in the log (keyframes in the wrong order).
 
 **Config and commands**
 - New `breeding` section and options for the new creatures.

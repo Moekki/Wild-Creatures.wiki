@@ -41,13 +41,15 @@ Vanilla items:
 
 <img src="images/items/duck_egg.png" width="32"> Laid by ducks every 5 to 10 minutes. Throw it to hatch a baby duck (one in 8 eggs). Snakes like to eat duck eggs, see [Breeding and Babies](Breeding-and-Babies).
 
+Duck Eggs count as eggs for <img src="images/items/minecraft_cake.png" width="24"> Cake and <img src="images/items/minecraft_pumpkin_pie.png" width="24"> Pumpkin Pie, and can be cooked into a <img src="images/items/cooked_duck_egg.png" width="24"> Cooked Duck Egg, see [Crafting](Crafting#cooking).
+
+## Creature heads
+
+Bear, Deer, Wild Boar, Crocodile, Gorilla, Panther, Shark, Owl, Eagle and Raccoon drop their head when a charged creeper kills them, and with a 2.5% chance when a player kills them. Heads can also be crafted, see [Decorations](Decorations#creature-heads).
+
 ## Crafting
 
-| Recipe | Result |
-|---|---|
-| 1 Flamingo Feather | 1 Pink Dye |
-
-The other drops are crafting materials for modpacks and other mods. They can be used in data pack recipes like any other item.
+Every drop is used in at least one recipe: materials like leather and bone meal, brewing, arrows, armor, tools and decorations. See [Crafting](Crafting), [Equipment](Equipment) and [Decorations](Decorations).
 
 ## Raw meat (with Expanded Foodsystem)
 
